@@ -5,8 +5,8 @@ import java.util.ArrayList;
 public class Main {
     public static void main(String[] args) throws InterruptedException {
 
-        int playerX = 30;
-        int playerY = 30;
+        int playerX;
+        int playerY;
 
         int score = 0;
 
